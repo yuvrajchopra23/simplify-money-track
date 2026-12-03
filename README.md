@@ -67,8 +67,8 @@ GET /v1/summary/months
 
 Create or edit .env inside track-app/:
 
-# Use http://10.0.2.2:4010 for Android Emulator
-# Use http://<YOUR-PC-LAN-IP>:4010 for a physical Android device on the same Wi-Fi/hotspot
+### Use http://10.0.2.2:4010 for Android Emulator
+### Use http://<YOUR-PC-LAN-IP>:4010 for a physical Android device on the same Wi-Fi/hotspot
 EXPO_PUBLIC_API_URL=http://10.144.214.142:4010
 
 
