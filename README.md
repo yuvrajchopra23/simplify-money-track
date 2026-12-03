@@ -3,7 +3,7 @@
 An offline-first React Native (Expo + TypeScript) implementation of the **Track** personal finance ledger screen, Engineered for deterministic integer-paise arithmetic, IST(`+05:30`) month bucketing, multi-Schema API normalization, and smooth 60fps scrolling over 4600+ transactions.
 
 ## Project Structure
-
+```text
 simplify-money/
 ├── track-api-mock/                  # Local mock REST API server (port 4010)
 │   ├── data/                        # Seed accounts, paginated transactions, changes & checkpoint.json
@@ -35,6 +35,7 @@ simplify-money/
     ├── DECISION_LOG.md
     ├── PR_412_REVIEW.md
     ├── README.md
+    ```
 
 ## Getting Started
 
