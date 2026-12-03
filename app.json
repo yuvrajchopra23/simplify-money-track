@@ -10,8 +10,8 @@
       "supportsTablet": true
     },
     "android": {
-      "package" : "com.simplifymoney.track",
-      "usesCleartextTraffic" : true, 
+      "package": "com.simplifymoney.track",
+      "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -25,6 +25,11 @@
     },
     "plugins": [
       "expo-sqlite"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "913b1cd7-c272-4988-afcc-27534d4f3f0b"
+      }
+    }
   }
 }
