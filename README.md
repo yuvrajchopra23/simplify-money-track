@@ -35,7 +35,8 @@ simplify-money/
     ├── DECISION_LOG.md
     ├── PR_412_REVIEW.md
     ├── README.md
-    ```
+
+```
 
 ## Getting Started
 
