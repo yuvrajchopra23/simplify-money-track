@@ -44,7 +44,7 @@ export function TransactionDetailModal({
             onRequestClose={onClose}
             >
                 <SafeAreaView style={styles.container}>
-                    <view style={styles.topBar}>
+                    <View style={styles.topBar}>
                         <Text style={styles.topTitle}>Transaction Details</Text>
                         <TouchableOpacity
                             onPress={onClose}
@@ -54,7 +54,7 @@ export function TransactionDetailModal({
                         >
                             <Text style={styles.closeText}>Done</Text>
                         </TouchableOpacity>
-                    </view>
+                    </View>
 
                     <ScrollView contentContainerStyle={styles.content}>
                         <View style={styles.heroCard}>
